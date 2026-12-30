@@ -1,0 +1,785 @@
+<!--
+  Hello!
+  -
+  Simplefolio is a clean and responsive portfolio template for Developers!
+  Created by Jacobo Martinez.
+  -
+  Github Repo: https://github.com/cobiwave/simplefolio/
+  Readme: https://github.com/cobiwave/simplefolio/README.md
+  -
+  For business & inquires, contact me -> jacobojavier98@gmail.com
+-->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/png" href="/src/assets/favicon.png" />
+
+    <!-- Todo: put here your site title -->
+    <title>Tanmay Porwal | SDE and AI/ML intern candidate</title>
+    <!-- Todo: add some coding keywords below - e.g: (javascript, yourusername, etc) -->
+    <meta
+      name="keywords"
+      content="Tanmay Porwal, tp318, SDE intern, AI/ML intern, machine learning, RAG, C++, CUDA, Python"
+    />
+    <!-- Todo: improve your SEO by adding a small description of you -->
+    <meta
+      name="description"
+      content="Tanmay Porwal, pre-final year CS student at NMIMS, looking for SDE and AI/ML internships."
+    />
+
+    <!-- Marks that JS is available, so reveal animations can hide content before they run -->
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&display=swap"
+    />
+    <link rel="stylesheet" href="/src/styles.css" />
+    <script type="module" src="/src/main.js"></script>
+  </head>
+
+  <!-- Todo: read the following HTML Todos to create your stunning portfolio website -->
+  <body class="bg-paper font-sans text-ink antialiased md:text-lg" id="top">
+    <!-- **** Hero Section **** -->
+    <section
+      id="hero"
+      class="flex min-h-svh items-center px-6 py-20 md:px-10 lg:px-16"
+    >
+      <div
+        class="mx-auto w-full max-w-7xl text-center md:text-left"
+        data-reveal-group
+      >
+        <!-- Todo: put your name and title here -->
+        <h1
+          class="mb-6 text-display font-bold tracking-[-0.02em]"
+          data-reveal="hero-title"
+        >
+          Tanmay Porwal
+        </h1>
+        <div data-reveal="hero-cta">
+          <p class="mb-4 text-heading">
+            Pre-final year B.Tech Computer Science student at NMIMS, graduating
+            2028. Looking for SDE/SWE and AI/ML internships.
+          </p>
+          <p class="mb-8 text-muted">
+            I build software and ML systems, then test where they break.
+          </p>
+          <a class="btn btn-brand text-lg" href="#projects">See my work</a>
+        </div>
+      </div>
+    </section>
+    <!-- /END Hero Section -->
+
+    <!-- **** About Section **** -->
+    <section id="about" class="px-6 py-24 md:px-10 lg:px-16 lg:py-40">
+      <div class="mx-auto max-w-7xl">
+        <div class="grid gap-6 lg:grid-cols-12 lg:gap-8" data-reveal-group>
+          <h2
+            class="text-caption uppercase lg:col-span-3"
+            data-reveal="section-label"
+          >
+            <span class="text-muted">(01)</span> About me
+          </h2>
+          <!-- Todo: one sentence that sums you up -->
+          <p class="text-heading lg:col-span-9" data-reveal="section-intro">
+            I like problems where a wrong answer is easy to produce and hard to
+            notice.
+          </p>
+        </div>
+
+        <div
+          class="mt-16 grid gap-10 md:grid-cols-12 md:gap-8 lg:mt-24"
+          data-reveal-group
+        >
+          <!-- Todo: your photo, 4:5 portrait (e.g. 1200 × 1500 px) -->
+          <div
+            class="overflow-hidden bg-placeholder md:col-span-5 lg:col-span-4 lg:col-start-4"
+            data-reveal="about-image"
+          >
+            <img
+              class="aspect-4/5 w-full object-cover"
+              src="/src/assets/tanmay.jpg"
+              alt="Tanmay Porwal"
+              width="960"
+              height="1200"
+              loading="lazy"
+            />
+          </div>
+          <div
+            class="flex flex-col items-start gap-6 md:col-span-7 md:self-end lg:col-span-4 lg:col-start-9"
+            data-reveal="about-text"
+          >
+            <p class="text-muted">
+              I study Computer Science at NMIMS MPSTME, Mumbai. My work spans a
+              C++ and CUDA optimisation solver, PyTorch forecasting models and
+              FastAPI applications.
+            </p>
+            <p class="text-muted">
+              As an intern I can take on backend, systems or ML work, and I
+              expect to learn a lot from the people reviewing it.
+            </p>
+            <a
+              class="btn btn-brand mt-2"
+              href="assets/resume.pdf"
+              target="_blank"
+              rel="noreferrer"
+            >
+              View Resume
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- /END About Section -->
+
+    <!-- **** Projects Section **** -->
+    <section id="projects" class="px-6 pb-24 md:px-10 lg:px-16 lg:pb-40">
+      <div class="mx-auto max-w-7xl border-t border-line pt-24 lg:pt-40">
+        <div class="grid gap-6 lg:grid-cols-12 lg:gap-8" data-reveal-group>
+          <h2
+            class="text-caption uppercase lg:col-span-3"
+            data-reveal="section-label"
+          >
+            <span class="text-muted">(02)</span> Projects
+          </h2>
+          <p class="text-heading lg:col-span-9" data-reveal="section-intro">
+            What each project does, what went wrong and what changed.
+          </p>
+        </div>
+
+        <div class="mt-16 space-y-24 lg:mt-24 lg:space-y-40">
+          <article
+            class="grid gap-6 border-t border-line pt-10 lg:grid-cols-12 lg:gap-8"
+            data-reveal-group
+          >
+            <div class="lg:col-span-3" data-reveal="project-text">
+              <h3 class="text-3xl/tight font-medium tracking-tight">
+                PM2.5 Forecaster
+              </h3>
+              <p class="mt-2 text-muted">AISEHack 2026, team leader</p>
+            </div>
+            <div class="lg:col-span-9" data-reveal="project-text">
+              <img
+                class="w-full"
+                src="/src/assets/pm25.svg"
+                width="1200"
+                height="420"
+                alt="PM2.5 Forecaster: how data flows through the project"
+                loading="lazy"
+              />
+              <h4 class="mt-8 mb-3 text-xl font-medium">What it does</h4>
+              <p class="mb-3 text-muted">
+                PM2.5 means particles in the air that are 2.5 micrometres wide
+                or smaller, about 30 times thinner than a human hair. They come
+                from vehicles, factories, crop burning and dust. Because they
+                are so small, they travel deep into the lungs and can reach the
+                blood.
+              </p>
+              <p class="mb-3 text-muted">
+                This project forecasts how much PM2.5 there will be across India
+                for the next 16 hours, using the past 10 hours of weather,
+                emissions and pollution. The data comes from atmospheric
+                simulations.
+              </p>
+              <h4 class="mt-8 mb-3 text-xl font-medium">Why it matters</h4>
+              <p class="mb-3 text-muted">
+                Air pollution is linked to about 1.67 million deaths a year in
+                India (Global Burden of Disease, 2019). A forecast gives time to
+                act: health agencies can warn people, and schools or outdoor
+                workers can change plans. Traditional physics simulations are
+                slow and costly to run, while a trained model gives its forecast
+                quickly.
+              </p>
+              <h4 class="mt-8 mb-3 text-xl font-medium">What broke</h4>
+              <ul class="list-disc space-y-2 pl-5 text-muted">
+                <li>
+                  Dangerous spikes are rare, so a model can score well on
+                  average and still miss them.
+                </li>
+                <li>
+                  Emission values were heavily skewed and spanned about 10
+                  orders of magnitude, so large values swamped the rest.
+                </li>
+              </ul>
+              <h4 class="mt-8 mb-3 text-xl font-medium">How it was fixed</h4>
+              <ul class="list-disc space-y-2 pl-5 text-muted">
+                <li>
+                  We wrote a loss that gives higher weight to high PM2.5 values.
+                </li>
+                <li>
+                  We scaled and log-transformed the skewed inputs before
+                  normalising them.
+                </li>
+                <li>
+                  Result: 0.94 correlation, with 0.18 to 0.19 SMAPE on pollution
+                  spikes.
+                </li>
+              </ul>
+              <h4 class="mt-8 mb-3 text-xl font-medium">
+                Tech stack and what each part does
+              </h4>
+              <dl class="grid gap-4 md:grid-cols-2">
+                <div class="border-t border-line pt-3">
+                  <dt class="font-medium">Python</dt>
+                  <dd class="text-muted">
+                    Data preparation, training and evaluation.
+                  </dd>
+                </div>
+                <div class="border-t border-line pt-3">
+                  <dt class="font-medium">PyTorch</dt>
+                  <dd class="text-muted">
+                    Builds and trains the model and the custom loss.
+                  </dd>
+                </div>
+                <div class="border-t border-line pt-3">
+                  <dt class="font-medium">ConvLSTM</dt>
+                  <dd class="text-muted">
+                    Learns how pollution moves across the map over time.
+                  </dd>
+                </div>
+                <div class="border-t border-line pt-3">
+                  <dt class="font-medium">U-Net</dt>
+                  <dd class="text-muted">
+                    Keeps fine spatial detail in the output map.
+                  </dd>
+                </div>
+                <div class="border-t border-line pt-3">
+                  <dt class="font-medium">CUDA</dt>
+                  <dd class="text-muted">Trains the model on a GPU.</dd>
+                </div>
+              </dl>
+              <div class="mt-8 flex flex-wrap items-center gap-6">
+                <a
+                  class="btn btn-brand"
+                  href="https://github.com/tp318/Pollution-Forecaster"
+                  target="_blank"
+                  rel="noreferrer"
+                  >View code</a
+                >
+              </div>
+            </div>
+          </article>
+          <article
+            class="grid gap-6 border-t border-line pt-10 lg:grid-cols-12 lg:gap-8"
+            data-reveal-group
+          >
+            <div class="lg:col-span-3" data-reveal="project-text">
+              <h3 class="text-3xl/tight font-medium tracking-tight">
+                Document Q&amp;A (RAG)
+              </h3>
+              <p class="mt-2 text-muted">2026</p>
+            </div>
+            <div class="lg:col-span-9" data-reveal="project-text">
+              <img
+                class="w-full"
+                src="/src/assets/rag.svg"
+                width="1200"
+                height="420"
+                alt="Document Q&amp;A (RAG): how data flows through the project"
+                loading="lazy"
+              />
+              <h4 class="mt-8 mb-3 text-xl font-medium">What it does</h4>
+              <p class="mb-3 text-muted">
+                Important answers often sit inside long PDFs and reports, and
+                reading all of them takes hours. A general AI chatbot has not
+                necessarily seen your files, and it can “hallucinate”: state
+                something false as if it were true.
+              </p>
+              <p class="mb-3 text-muted">
+                RAG (retrieval-augmented generation) works like an open-book
+                exam. The app splits your PDF, DOCX and TXT files into small
+                passages, finds the ones that match your question, and asks the
+                AI to answer from those passages with a citation.
+              </p>
+              <h4 class="mt-8 mb-3 text-xl font-medium">Why it matters</h4>
+              <p class="mb-3 text-muted">
+                In my evaluation it produced about 40% fewer hallucinations than
+                naive prompting, meaning asking the model directly without this
+                retrieval step. Finding the passages took about 320 ms on
+                average. It reduces mistakes but does not remove them, which is
+                why the citation is there to check.
+              </p>
+              <h4 class="mt-8 mb-3 text-xl font-medium">What broke</h4>
+              <ul class="list-disc space-y-2 pl-5 text-muted">
+                <li>
+                  The design problem: meaning-based search can miss exact terms,
+                  and keyword search misses rephrased questions.
+                </li>
+                <li>Re-reading unchanged files wastes time.</li>
+              </ul>
+              <h4 class="mt-8 mb-3 text-xl font-medium">How it was fixed</h4>
+              <ul class="list-disc space-y-2 pl-5 text-muted">
+                <li>
+                  I run both searches and merge their rankings with Reciprocal
+                  Rank Fusion.
+                </li>
+                <li>
+                  Each file is identified by a hash of its content, so unchanged
+                  files are skipped.
+                </li>
+              </ul>
+              <h4 class="mt-8 mb-3 text-xl font-medium">
+                Tech stack and what each part does
+              </h4>
+              <dl class="grid gap-4 md:grid-cols-2">
+                <div class="border-t border-line pt-3">
+                  <dt class="font-medium">FastAPI</dt>
+                  <dd class="text-muted">Serves the web app and its API.</dd>
+                </div>
+                <div class="border-t border-line pt-3">
+                  <dt class="font-medium">sentence-transformers</dt>
+                  <dd class="text-muted">
+                    all-MiniLM-L6-v2 turns text into vectors that capture
+                    meaning.
+                  </dd>
+                </div>
+                <div class="border-t border-line pt-3">
+                  <dt class="font-medium">FAISS</dt>
+                  <dd class="text-muted">
+                    Finds the closest vectors to the question.
+                  </dd>
+                </div>
+                <div class="border-t border-line pt-3">
+                  <dt class="font-medium">TF-IDF</dt>
+                  <dd class="text-muted">Matches exact keywords.</dd>
+                </div>
+                <div class="border-t border-line pt-3">
+                  <dt class="font-medium">tiktoken</dt>
+                  <dd class="text-muted">
+                    Splits documents into chunks of up to 512 tokens with 64
+                    overlapping.
+                  </dd>
+                </div>
+                <div class="border-t border-line pt-3">
+                  <dt class="font-medium">Claude 3 Haiku</dt>
+                  <dd class="text-muted">
+                    Writes the answer from the retrieved chunks.
+                  </dd>
+                </div>
+              </dl>
+              <div class="mt-8 flex flex-wrap items-center gap-6">
+                <a
+                  class="btn btn-brand"
+                  href="https://github.com/tp318/RAG-Query-Retrieval-System"
+                  target="_blank"
+                  rel="noreferrer"
+                  >View code</a
+                >
+              </div>
+            </div>
+          </article>
+          <article
+            class="grid gap-6 border-t border-line pt-10 lg:grid-cols-12 lg:gap-8"
+            data-reveal-group
+          >
+            <div class="lg:col-span-3" data-reveal="project-text">
+              <h3 class="text-3xl/tight font-medium tracking-tight">NIRNAY</h3>
+              <p class="mt-2 text-muted">Optimisation solver, 2026</p>
+            </div>
+            <div class="lg:col-span-9" data-reveal="project-text">
+              <img
+                class="w-full"
+                src="/src/assets/nirnay.svg"
+                width="1200"
+                height="420"
+                alt="NIRNAY: how data flows through the project"
+                loading="lazy"
+              />
+              <h4 class="mt-8 mb-3 text-xl font-medium">What it does</h4>
+              <p class="text-muted">
+                Solves linear, convex quadratic and mixed-integer problems, for
+                planners with tasks such as refinery blending. It reads a model
+                file and returns the best value of each variable. I wrote it
+                from scratch, with no third-party solver or math libraries.
+              </p>
+              <h4 class="mt-8 mb-3 text-xl font-medium">What broke</h4>
+              <ul class="list-disc space-y-2 pl-5 text-muted">
+                <li>
+                  Some runs reported “optimal” with a wrong result, which is
+                  dangerous because a planner would trust it.
+                </li>
+                <li>The GPU method diverged on 2 test problems.</li>
+                <li>2 large problems hit the time limit.</li>
+              </ul>
+              <h4 class="mt-8 mb-3 text-xl font-medium">How it was fixed</h4>
+              <ul class="list-disc space-y-2 pl-5 text-muted">
+                <li>
+                  Fixed the false “optimal” results, the divergence and both
+                  timeouts. One large problem now finishes in 0.43 s.
+                </li>
+                <li>
+                  The benchmarks now record 0 wrong answers. It solves 116 of
+                  138 QPs, though HiGHS is still ahead on hard integer problems.
+                </li>
+              </ul>
+              <h4 class="mt-8 mb-3 text-xl font-medium">
+                Tech stack and what each part does
+              </h4>
+              <dl class="grid gap-4 md:grid-cols-2">
+                <div class="border-t border-line pt-3">
+                  <dt class="font-medium">C++17</dt>
+                  <dd class="text-muted">
+                    The whole solver core: presolve, interior point, dual
+                    simplex and branch-and-cut.
+                  </dd>
+                </div>
+                <div class="border-t border-line pt-3">
+                  <dt class="font-medium">CUDA</dt>
+                  <dd class="text-muted">
+                    Runs the first-order method (PDHG) on the GPU, 3 to 5 times
+                    faster per iteration than 12 CPU threads.
+                  </dd>
+                </div>
+                <div class="border-t border-line pt-3">
+                  <dt class="font-medium">Docker</dt>
+                  <dd class="text-muted">
+                    Lets anyone run the solver with one command, without
+                    building it.
+                  </dd>
+                </div>
+                <div class="border-t border-line pt-3">
+                  <dt class="font-medium">GitHub Actions</dt>
+                  <dd class="text-muted">
+                    Builds the release binary and checks that it solves a known
+                    test problem.
+                  </dd>
+                </div>
+              </dl>
+              <div class="mt-8 flex flex-wrap items-center gap-6">
+                <a
+                  class="btn btn-brand"
+                  href="https://github.com/tp318/NIRNAY"
+                  target="_blank"
+                  rel="noreferrer"
+                  >View code</a
+                >
+              </div>
+            </div>
+          </article>
+          <article
+            class="grid gap-6 border-t border-line pt-10 lg:grid-cols-12 lg:gap-8"
+            data-reveal-group
+          >
+            <div class="lg:col-span-3" data-reveal="project-text">
+              <h3 class="text-3xl/tight font-medium tracking-tight">
+                PRATIBIMB
+              </h3>
+              <p class="mt-2 text-muted">
+                Team project, SIH 2026 problem statement
+              </p>
+            </div>
+            <div class="lg:col-span-9" data-reveal="project-text">
+              <img
+                class="w-full"
+                src="/src/assets/pratibimb.svg"
+                width="1200"
+                height="420"
+                alt="PRATIBIMB: how data flows through the project"
+                loading="lazy"
+              />
+              <h4 class="mt-8 mb-3 text-xl font-medium">What it does</h4>
+              <p class="text-muted">
+                A digital twin of a UAV piston engine for operators and ground
+                crews. It compares engine readings with what a healthy engine
+                should show, flags faults and estimates remaining life. It is
+                trained and tested on simulated data.
+              </p>
+              <h4 class="mt-8 mb-3 text-xl font-medium">What broke</h4>
+              <ul class="list-disc space-y-2 pl-5 text-muted">
+                <li>
+                  All three “healthy” runs were identical, because the random
+                  seed only drove noise that was switched off.
+                </li>
+                <li>
+                  The test set had no healthy examples, so perfect precision
+                  meant nothing.
+                </li>
+                <li>
+                  Cooling fault recall was 0.000, because the twin assumed
+                  different conditions from the engine it was copying.
+                </li>
+              </ul>
+              <h4 class="mt-8 mb-3 text-xl font-medium">How it was fixed</h4>
+              <ul class="list-disc space-y-2 pl-5 text-muted">
+                <li>
+                  Each run now varies engine build, altitude, temperature and
+                  sensor noise.
+                </li>
+                <li>
+                  Healthy runs were added to the test set, and the code now
+                  fails if only one class is present.
+                </li>
+                <li>
+                  The twin now uses each run’s own conditions. Cooling recall
+                  rose to 1.000 and accuracy from 0.779 to 0.967.
+                </li>
+              </ul>
+              <h4 class="mt-8 mb-3 text-xl font-medium">
+                Tech stack and what each part does
+              </h4>
+              <dl class="grid gap-4 md:grid-cols-2">
+                <div class="border-t border-line pt-3">
+                  <dt class="font-medium">Python</dt>
+                  <dd class="text-muted">
+                    Engine simulator and data pipeline.
+                  </dd>
+                </div>
+                <div class="border-t border-line pt-3">
+                  <dt class="font-medium">PyTorch</dt>
+                  <dd class="text-muted">
+                    Autoencoder that flags unusual behaviour.
+                  </dd>
+                </div>
+                <div class="border-t border-line pt-3">
+                  <dt class="font-medium">XGBoost</dt>
+                  <dd class="text-muted">Classifies the type of fault.</dd>
+                </div>
+                <div class="border-t border-line pt-3">
+                  <dt class="font-medium">FastAPI</dt>
+                  <dd class="text-muted">Serves results to the dashboard.</dd>
+                </div>
+                <div class="border-t border-line pt-3">
+                  <dt class="font-medium">WebSocket</dt>
+                  <dd class="text-muted">Streams engine readings live.</dd>
+                </div>
+              </dl>
+              <div class="mt-8 flex flex-wrap items-center gap-6">
+                <a
+                  class="btn btn-brand"
+                  href="https://github.com/tp318/PRATIBIMB1"
+                  target="_blank"
+                  rel="noreferrer"
+                  >View code</a
+                ><a
+                  class="link-underline font-medium"
+                  href="https://pratibimb-1.vercel.app/"
+                  target="_blank"
+                  rel="noreferrer"
+                  >Live demo</a
+                >
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- /END Projects Section -->
+
+    <section id="skills" class="px-6 pb-24 md:px-10 lg:px-16 lg:pb-40">
+      <div class="mx-auto max-w-7xl">
+        <div class="grid gap-6 lg:grid-cols-12 lg:gap-8" data-reveal-group>
+          <h2
+            class="text-caption uppercase lg:col-span-3"
+            data-reveal="section-label"
+          >
+            <span class="text-muted">(03)</span> Skills
+          </h2>
+          <p class="text-heading lg:col-span-9" data-reveal="section-intro">
+            What I work with.
+          </p>
+          <div
+            class="grid gap-6 md:grid-cols-2 lg:col-span-9 lg:col-start-4"
+            data-reveal="about-text"
+          >
+            <div class="border-t border-line pt-4">
+              <h3 class="font-medium">Languages</h3>
+              <p class="text-muted">
+                C++17, Python, Java, SQL, JavaScript, HTML, CSS
+              </p>
+            </div>
+            <div class="border-t border-line pt-4">
+              <h3 class="font-medium">ML and data</h3>
+              <p class="text-muted">
+                PyTorch, scikit-learn, NumPy, SciPy, pandas, FAISS,
+                sentence-transformers
+              </p>
+            </div>
+            <div class="border-t border-line pt-4">
+              <h3 class="font-medium">Engineering</h3>
+              <p class="text-muted">
+                FastAPI, REST APIs, multithreading, CUDA, Docker, GitHub
+                Actions, Linux, AWS (SageMaker, S3), MySQL, SQL Server
+              </p>
+            </div>
+            <div class="border-t border-line pt-4">
+              <h3 class="font-medium">Fundamentals</h3>
+              <p class="text-muted">
+                Data structures and algorithms, operating systems, DBMS, object
+                oriented programming
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="achievements" class="px-6 pb-24 md:px-10 lg:px-16 lg:pb-40">
+      <div class="mx-auto max-w-7xl">
+        <div class="grid gap-6 lg:grid-cols-12 lg:gap-8" data-reveal-group>
+          <h2
+            class="text-caption uppercase lg:col-span-3"
+            data-reveal="section-label"
+          >
+            <span class="text-muted">(04)</span> Achievements
+          </h2>
+          <p class="text-heading lg:col-span-9" data-reveal="section-intro">
+            Tested against other teams.
+          </p>
+          <div
+            class="grid gap-6 md:grid-cols-2 lg:col-span-9 lg:col-start-4"
+            data-reveal="about-text"
+          >
+            <div class="border-t border-line pt-4">
+              <h3 class="font-medium">ANRF AISEHack 2026 finale</h3>
+              <p class="text-muted">
+                Team leader. Honorary Mention for innovation; 2nd on the public
+                and 4th on the private leaderboard among the top 35 of 200+
+                teams.
+              </p>
+            </div>
+            <div class="border-t border-line pt-4">
+              <h3 class="font-medium">Amazon ML Challenge 2026</h3>
+              <p class="text-muted">
+                Rank 1722 among 32k+ teams, F1 score 0.9722 on business entity
+                resolution.
+              </p>
+            </div>
+            <div class="border-t border-line pt-4">
+              <h3 class="font-medium">Team UAS NMIMS</h3>
+              <p class="text-muted">
+                R&amp;D Lead, 2024 to 2026. Contributed to a 2nd place
+                fixed-wing finish at Boeing’s Zonals.
+              </p>
+            </div>
+            <div class="border-t border-line pt-4">
+              <h3 class="font-medium">Education</h3>
+              <p class="text-muted">
+                B.Tech Computer Science, SVKM’s NMIMS MPSTME, Mumbai, 2024 to
+                2028
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- **** Contact Section **** -->
+    <section
+      id="contact"
+      class="on-dark bg-ink px-6 py-24 text-paper md:px-10 lg:px-16 lg:py-40"
+    >
+      <div
+        class="mx-auto grid max-w-7xl gap-6 lg:grid-cols-12 lg:gap-8"
+        data-reveal-group
+      >
+        <h2
+          class="text-caption uppercase lg:col-span-3"
+          data-reveal="section-label"
+        >
+          <span class="text-paper/60">(05)</span> Contact
+        </h2>
+        <p class="text-heading lg:col-span-9" data-reveal="section-intro">
+          Hiring SDE or AI/ML interns? I’d like to hear about the work.
+        </p>
+        <p class="mt-6 lg:col-span-9 lg:col-start-4" data-reveal="contact-cta">
+          <a
+            class="btn btn-light text-lg"
+            href="mailto:tanmayporwal19@gmail.com"
+            >Email me</a
+          >
+        </p>
+      </div>
+    </section>
+    <!-- /END Contact Section -->
+
+    <!-- **** Footer Section **** -->
+    <!-- Icons: Font Awesome Free by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0) -->
+    <footer class="on-dark bg-ink px-6 pb-10 text-paper md:px-10 lg:px-16">
+      <div
+        class="mx-auto flex max-w-7xl flex-col gap-8 border-t border-paper/15 pt-8 md:flex-row md:items-center md:justify-between"
+      >
+        <!-- Notice: if you want to give me some credit, it will be huge for me! if not, put your data on it -->
+        <span></span>
+
+        <div class="flex items-center gap-2">
+          <!-- Todo: put your social profile links in each href -->
+          <ul class="flex gap-1">
+            <li>
+              <a
+                class="flex size-11 items-center justify-center text-paper/60 transition-colors hover:text-paper"
+                href="https://x.com/mangolassi74"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="X (Twitter)"
+              >
+                <svg
+                  class="size-5"
+                  viewBox="0 0 448 512"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M357.2 48L427.8 48 273.6 224.2 455 464 313 464 201.7 318.6 74.5 464 3.8 464 168.7 275.5-5.2 48 140.4 48 240.9 180.9 357.2 48zM332.4 421.8l39.1 0-252.4-333.8-42 0 255.3 333.8z"
+                  />
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a
+                class="flex size-11 items-center justify-center text-paper/60 transition-colors hover:text-paper"
+                href="https://www.linkedin.com/in/tanmay-porwal-885b10274/"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="LinkedIn"
+              >
+                <span class="font-medium" aria-hidden="true">in</span>
+              </a>
+            </li>
+            <li>
+              <a
+                class="flex size-11 items-center justify-center text-paper/60 transition-colors hover:text-paper"
+                href="https://github.com/tp318"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="GitHub"
+              >
+                <svg
+                  class="size-5"
+                  viewBox="0 0 512 512"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M216.5 362.5c-66-8-112.5-55.5-112.5-117 0-25 9-52 24-70-6.5-16.5-5.5-51.5 2-66 20-2.5 47 8 63 22.5 19-6 39-9 63.5-9s44.5 3 62.5 8.5c15.5-14 43-24.5 63-22 7 13.5 8 48.5 1.5 65.5 16 19 24.5 44.5 24.5 70.5 0 61.5-46.5 108-113.5 116.5 17 11 28.5 35 28.5 62.5l0 52C323 491.5 335.5 500 350.5 494 441 459.5 512 369 512 257 512 115.5 397 0 255.5 0S0 115.5 0 257c0 111 70.5 203 165.5 237.5 13.5 5 26.5-4 26.5-17.5l0-40c-7 3-16 5-24 5-33 0-52.5-18-66.5-51.5-5.5-13.5-11.5-21.5-23-23-6-.5-8-3-8-6 0-6 10-10.5 20-10.5 14.5 0 27 9 40 27.5 10 14.5 20.5 21 33 21s20.5-4.5 32-16c8.5-8.5 15-16 21-21z"
+                  />
+                </svg>
+              </a>
+            </li>
+          </ul>
+
+          <a
+            class="flex size-11 items-center justify-center rounded-full border border-paper/15 transition-colors hover:border-paper"
+            href="#top"
+            aria-label="Back to top"
+          >
+            <svg
+              class="size-4"
+              viewBox="0 0 448 512"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                d="M201.4 105.4c12.5-12.5 32.8-12.5 45.3 0l192 192c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L224 173.3 54.6 342.6c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3l192-192z"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+    <!-- /END Footer Section -->
+  </body>
+</html>

@@ -167,3 +167,28 @@
     --btn-fg: var(--color-ink);
   }
 }
+
+.gallery {
+  display: grid;
+}
+.gallery-slide {
+  grid-area: 1 / 1;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.7s,
+    visibility 0.7s;
+}
+.gallery-slide.is-active {
+  opacity: 1;
+  visibility: visible;
+}
+.gallery-slide img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+}
+.gallery-slide figcaption {
+  margin-top: 0.75rem;
+}

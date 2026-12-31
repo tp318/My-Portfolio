@@ -1,3 +1,4 @@
+import "./scripts/gallery.js";
 import initScrollAnimations from "./scripts/scrollAnimations";
 import { reveals, motion, smoothScroll } from "./data/animationConfig";
 
